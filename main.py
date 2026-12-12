@@ -136,5 +136,4 @@ async def create_and_publish_reel(
 if __name__ == "__main__":
     port = int(os.getenv("PORT", "10000"))
     mcp.run(
-        port=port
       )
